@@ -1,0 +1,18 @@
+/* Koen Kruk */
+/* 4/24/2026 */
+/* EVIDENCE: JS Functions */
+
+/* CSS reset rule */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Define CSS variables */
+:root {
+  --font-size: 16px;
+  --aquamarine: rgb(127, 255, 212);
+  --white: #fff;
+}
